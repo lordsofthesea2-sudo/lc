@@ -1,0 +1,6 @@
+# El raw de GitHub sirve los bytes tal cual estan en el repo. LF en todo lo que
+# el executor lee, CRLF solo en el script de PowerShell.
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.md text eol=lf
+*.lua text eol=lf

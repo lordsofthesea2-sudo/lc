@@ -1,0 +1,15 @@
+# dist/ se versiona a proposito: es el archivo que sirve el raw para loadstring.
+# No lo ignores o el loader remoto se queda sin nada que descargar.
+
+# Config del banco. No es parte del entregable y este repo se sirve en publico;
+# borra esta linea si prefieres versionarlo.
+CLAUDE.md
+
+# Artefactos que escribe el executor en su carpeta workspace, no en el repo,
+# pero por si acaso acaban aqui al copiarlos.
+olliE_bf_capture.json
+olliE_bf_autofarm.json
+
+# Windows
+Thumbs.db
+desktop.ini
